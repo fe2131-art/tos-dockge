@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Dockge TOS 7 Docker application.
+# File name MUST be: dockge.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge 是为 TerraMaster NAS 打造的 Docker Compose 堆栈管理器。在精美的 Web 界面中创建、编辑、启动、停止和更新 Compose 堆栈，并实时查看进度和终端输出。基于 Dockge 官方 Docker 镜像（MIT 许可证）打包。Dockge 通过 Docker 套接字（以只读方式挂载）与 Docker 引擎通信来管理堆栈，并将堆栈定义保存为普通的 compose.yaml 文件。默认未配置登录：首次打开应用时，设置页面会要求创建用户名和密码——没有默认密码，请立即创建账号，并仅在可信网络中使用。"
+
+[zh-hk]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge 是為 TerraMaster NAS 打造的 Docker Compose 堆疊管理器。在精美的 Web 介面中建立、編輯、啟動、停止和更新 Compose 堆疊，並即時查看進度和終端機輸出。基於 Dockge 官方 Docker 映像（MIT 授權）打包。Dockge 透過 Docker 套接字（以唯讀方式掛載）與 Docker 引擎通訊來管理堆疊，並將堆疊定義儲存為普通的 compose.yaml 檔案。預設未設定登入：首次開啟應用程式時，設定頁面會要求建立使用者名稱和密碼——沒有預設密碼，請立即建立帳號，並僅在可信網路中使用。"
+
+[en-us]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge is a Docker Compose stack manager for your TerraMaster NAS. Create, edit, start, stop and update your Compose stacks from a fancy web UI, with real-time progress and terminal output. Packaged from the official Dockge Docker image (MIT license). Dockge talks to the Docker engine through the Docker socket (mounted read-only) to manage your stacks, and stores your stack definitions as plain compose.yaml files. By default no login is configured: the first time you open the app, a setup page asks you to create a username and password — there is no default password, so create your account right away and keep the app on your trusted network."
+
+[ko-kr]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge는 TerraMaster NAS용 Docker Compose 스택 관리자입니다. 멋진 웹 UI에서 Compose 스택을 만들고, 편집하고, 시작하고, 중지하고, 업데이트할 수 있으며, 진행 상황과 터미널 출력을 실시간으로 확인할 수 있습니다. 공식 Dockge Docker 이미지(MIT 라이선스)를 기반으로 패키징되었습니다. Dockge는 스택을 관리하기 위해 Docker 소켓(읽기 전용으로 마운트)을 통해 Docker 엔진과 통신하며, 스택 정의를 일반 compose.yaml 파일로 저장합니다. 기본적으로 로그인이 설정되어 있지 않습니다. 앱을 처음 열면 설정 페이지에서 사용자 이름과 비밀번호를 만들도록 요청합니다. 기본 비밀번호는 없으므로 즉시 계정을 만들고 신뢰할 수 있는 네트워크에서만 사용하세요."
+
+[ja-jp]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge は TerraMaster NAS の Docker Compose スタックマネージャです。Compose スタックの作成・編集・起動・停止・更新を、リアルタイムの進捗とターミナル出力を備えた Web UI で行えます。公式 Dockge Docker イメージ（MIT ライセンス）を基にパッケージ化しました。Dockge はスタック管理のため、Docker ソケット（読み取り専用でマウント）経由で Docker エンジンと通信し、スタック定義を通常の compose.yaml ファイルとして保存します。既定ではログインは設定されていません。初めてアプリを開くとセットアップページが表示され、ユーザー名とパスワードの作成を求められます。既定のパスワードは無いため、すぐにアカウントを作成し、信頼できるネットワークでのみ使ってください。"
+
+[de-de]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge ist ein Docker-Compose-Stack-Manager für Ihr TerraMaster NAS. Erstellen, bearbeiten, starten, stoppen und aktualisieren Sie Ihre Compose-Stacks über eine elegante Weboberfläche mit Fortschrittsanzeige und Terminalausgabe in Echtzeit. Paketiert aus dem offiziellen Dockge-Docker-Image (MIT-Lizenz). Dockge kommuniziert über den Docker-Socket (nur lesend eingebunden) mit der Docker-Engine, um Ihre Stacks zu verwalten, und speichert Ihre Stack-Definitionen als normale compose.yaml-Dateien. Standardmäßig ist keine Anmeldung eingerichtet: Beim ersten Öffnen der App fragt eine Einrichtungsseite nach Benutzername und Passwort — es gibt kein Standardpasswort, also legen Sie sofort ein Konto an und nutzen Sie die App nur in Ihrem vertrauenswürdigen Netzwerk."
+
+[fr-fr]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge est un gestionnaire de piles Docker Compose pour votre NAS TerraMaster. Créez, modifiez, démarrez, arrêtez et mettez à jour vos piles Compose depuis une élégante interface web, avec la progression et la sortie du terminal en temps réel. Package créé à partir de l'image Docker officielle Dockge (licence MIT). Dockge communique avec le moteur Docker via le socket Docker (monté en lecture seule) pour gérer vos piles, et stocke vos définitions de piles sous forme de fichiers compose.yaml ordinaires. Par défaut, aucune connexion n'est configurée : la première fois que vous ouvrez l'application, une page de configuration vous demande de créer un nom d'utilisateur et un mot de passe — il n'y a pas de mot de passe par défaut, créez donc votre compte immédiatement et utilisez l'application uniquement sur votre réseau de confiance."
+
+[it-it]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge è un gestore di stack Docker Compose per il tuo NAS TerraMaster. Crea, modifica, avvia, arresta e aggiorna i tuoi stack Compose da un'elegante interfaccia web, con avanzamento e output del terminale in tempo reale. Pacchetto basato sull'immagine Docker ufficiale di Dockge (licenza MIT). Dockge comunica con il motore Docker tramite il socket Docker (montato in sola lettura) per gestire i tuoi stack e salva le definizioni degli stack come normali file compose.yaml. Per impostazione predefinita non è configurato alcun login: la prima volta che apri l'app, una pagina di configurazione ti chiede di creare un nome utente e una password — non esiste una password predefinita, quindi crea subito il tuo account e usa l'app solo sulla tua rete fidata."
+
+[es-es]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge es un administrador de pilas de Docker Compose para tu NAS TerraMaster. Crea, edita, inicia, detiene y actualiza tus pilas de Compose desde una elegante interfaz web, con el progreso y la salida de la terminal en tiempo real. Empaquetado desde la imagen Docker oficial de Dockge (licencia MIT). Dockge se comunica con el motor Docker a través del socket Docker (montado en solo lectura) para gestionar tus pilas, y guarda tus definiciones de pilas como archivos compose.yaml normales. Por defecto no hay ningún inicio de sesión configurado: la primera vez que abras la aplicación, una página de configuración te pedirá crear un nombre de usuario y una contraseña — no hay una contraseña predeterminada, así que crea tu cuenta de inmediato y usa la aplicación solo en tu red de confianza."
+
+[hu-hu]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "A Dockge Docker Compose-veremkezelő a TerraMaster NAS-hoz. Hozzon létre, szerkesszen, indítson, állítson le és frissítsen Compose-vermeket egy elegáns webes felületen, valós idejű előrehaladással és terminálkimenettel. A hivatalos Dockge Docker-kép (MIT licenc) alapján csomagolva. A Dockge a Docker-socketen keresztül (csak olvashatóan csatolva) kommunikál a Docker-motorral a vermek kezeléséhez, és a veremdefiníciókat közönséges compose.yaml fájlokként tárolja. Alapértelmezés szerint nincs beállítva bejelentkezés: az alkalmazás első megnyitásakor egy beállítóoldal felhasználónév és jelszó létrehozását kéri — nincs alapértelmezett jelszó, ezért hozza létre azonnal a fiókját, és csak megbízható hálózaton használja az alkalmazást."
+
+[pl-pl]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge to menedżer stosów Docker Compose dla Twojego NAS TerraMaster. Twórz, edytuj, uruchamiaj, zatrzymuj i aktualizuj stosy Compose z poziomu eleganckiego interfejsu internetowego, z postępem i wyjściem terminala w czasie rzeczywistym. Spakowano na podstawie oficjalnego obrazu Docker Dockge (licencja MIT). Dockge komunikuje się z silnikiem Docker przez gniazdo Docker (zamontowane tylko do odczytu), aby zarządzać Twoimi stosami, i przechowuje definicje stosów jako zwykłe pliki compose.yaml. Domyślnie logowanie nie jest skonfigurowane: przy pierwszym otwarciu aplikacji strona konfiguracji poprosi o utworzenie nazwy użytkownika i hasła — nie ma domyślnego hasła, więc od razu utwórz konto i korzystaj z aplikacji tylko w zaufanej sieci."
+
+[tr-tr]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge, TerraMaster NAS'ınız için bir Docker Compose yığın yöneticisidir. Compose yığınlarınızı, gerçek zamanlı ilerleme ve terminal çıktısı sunan şık bir web arayüzünden oluşturun, düzenleyin, başlatın, durdurun ve güncelleyin. Resmi Dockge Docker görüntüsünden (MIT lisansı) paketlenmiştir. Dockge, yığınlarınızı yönetmek için Docker soketi (salt okunur olarak bağlanmış) üzerinden Docker motoruyla iletişim kurar ve yığın tanımlarınızı sıradan compose.yaml dosyaları olarak saklar. Varsayılan olarak giriş yapılandırılmamıştır: uygulamayı ilk açtığınızda bir kurulum sayfası sizden kullanıcı adı ve şifre oluşturmanızı ister — varsayılan şifre yoktur, bu nedenle hesabınızı hemen oluşturun ve uygulamayı yalnızca güvenilir ağınızda kullanın."
+
+[ru-ru]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge — это менеджер стеков Docker Compose для вашего NAS TerraMaster. Создавайте, редактируйте, запускайте, останавливайте и обновляйте стеки Compose через элегантный веб-интерфейс с прогрессом и выводом терминала в реальном времени. Пакет собран из официального Docker-образа Dockge (лицензия MIT). Dockge общается с движком Docker через Docker-сокет (смонтирован только для чтения), чтобы управлять вашими стеками, и хранит определения стеков в виде обычных файлов compose.yaml. По умолчанию вход не настроен: при первом открытии приложения страница настройки попросит создать имя пользователя и пароль — пароля по умолчанию нет, поэтому сразу создайте учётную запись и используйте приложение только в доверенной сети."
+
+[pt-pt]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "O Dockge é um gestor de pilhas Docker Compose para o seu NAS TerraMaster. Crie, edite, inicie, pare e atualize as suas pilhas Compose a partir de uma elegante interface web, com o progresso e a saída do terminal em tempo real. Empacotado a partir da imagem Docker oficial do Dockge (licença MIT). O Dockge comunica com o motor Docker através do socket Docker (montado só de leitura) para gerir as suas pilhas, e guarda as definições das pilhas como ficheiros compose.yaml normais. Por predefinição, não está configurado nenhum início de sessão: da primeira vez que abrir a aplicação, uma página de configuração pede para criar um nome de utilizador e uma palavra-passe — não há palavra-passe predefinida, por isso crie já a sua conta e use a aplicação apenas na sua rede de confiança."
+
+[cs-cz]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge is a Docker Compose stack manager for your TerraMaster NAS. Create, edit, start, stop and update your Compose stacks from a fancy web UI, with real-time progress and terminal output. Packaged from the official Dockge Docker image (MIT license). Dockge talks to the Docker engine through the Docker socket (mounted read-only) to manage your stacks, and stores your stack definitions as plain compose.yaml files. By default no login is configured: the first time you open the app, a setup page asks you to create a username and password — there is no default password, so create your account right away and keep the app on your trusted network."
+
+[da-dk]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge is a Docker Compose stack manager for your TerraMaster NAS. Create, edit, start, stop and update your Compose stacks from a fancy web UI, with real-time progress and terminal output. Packaged from the official Dockge Docker image (MIT license). Dockge talks to the Docker engine through the Docker socket (mounted read-only) to manage your stacks, and stores your stack definitions as plain compose.yaml files. By default no login is configured: the first time you open the app, a setup page asks you to create a username and password — there is no default password, so create your account right away and keep the app on your trusted network."
+
+[nl-nl]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge is a Docker Compose stack manager for your TerraMaster NAS. Create, edit, start, stop and update your Compose stacks from a fancy web UI, with real-time progress and terminal output. Packaged from the official Dockge Docker image (MIT license). Dockge talks to the Docker engine through the Docker socket (mounted read-only) to manage your stacks, and stores your stack definitions as plain compose.yaml files. By default no login is configured: the first time you open the app, a setup page asks you to create a username and password — there is no default password, so create your account right away and keep the app on your trusted network."
+
+[nb-no]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge is a Docker Compose stack manager for your TerraMaster NAS. Create, edit, start, stop and update your Compose stacks from a fancy web UI, with real-time progress and terminal output. Packaged from the official Dockge Docker image (MIT license). Dockge talks to the Docker engine through the Docker socket (mounted read-only) to manage your stacks, and stores your stack definitions as plain compose.yaml files. By default no login is configured: the first time you open the app, a setup page asks you to create a username and password — there is no default password, so create your account right away and keep the app on your trusted network."
+
+[sv-se]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge is a Docker Compose stack manager for your TerraMaster NAS. Create, edit, start, stop and update your Compose stacks from a fancy web UI, with real-time progress and terminal output. Packaged from the official Dockge Docker image (MIT license). Dockge talks to the Docker engine through the Docker socket (mounted read-only) to manage your stacks, and stores your stack definitions as plain compose.yaml files. By default no login is configured: the first time you open the app, a setup page asks you to create a username and password — there is no default password, so create your account right away and keep the app on your trusted network."
+
+[el-gr]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge is a Docker Compose stack manager for your TerraMaster NAS. Create, edit, start, stop and update your Compose stacks from a fancy web UI, with real-time progress and terminal output. Packaged from the official Dockge Docker image (MIT license). Dockge talks to the Docker engine through the Docker socket (mounted read-only) to manage your stacks, and stores your stack definitions as plain compose.yaml files. By default no login is configured: the first time you open the app, a setup page asks you to create a username and password — there is no default password, so create your account right away and keep the app on your trusted network."
+
+[ro-ro]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge is a Docker Compose stack manager for your TerraMaster NAS. Create, edit, start, stop and update your Compose stacks from a fancy web UI, with real-time progress and terminal output. Packaged from the official Dockge Docker image (MIT license). Dockge talks to the Docker engine through the Docker socket (mounted read-only) to manage your stacks, and stores your stack definitions as plain compose.yaml files. By default no login is configured: the first time you open the app, a setup page asks you to create a username and password — there is no default password, so create your account right away and keep the app on your trusted network."
+
+[th-th]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge is a Docker Compose stack manager for your TerraMaster NAS. Create, edit, start, stop and update your Compose stacks from a fancy web UI, with real-time progress and terminal output. Packaged from the official Dockge Docker image (MIT license). Dockge talks to the Docker engine through the Docker socket (mounted read-only) to manage your stacks, and stores your stack definitions as plain compose.yaml files. By default no login is configured: the first time you open the app, a setup page asks you to create a username and password — there is no default password, so create your account right away and keep the app on your trusted network."
+
+[vi-vn]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge is a Docker Compose stack manager for your TerraMaster NAS. Create, edit, start, stop and update your Compose stacks from a fancy web UI, with real-time progress and terminal output. Packaged from the official Dockge Docker image (MIT license). Dockge talks to the Docker engine through the Docker socket (mounted read-only) to manage your stacks, and stores your stack definitions as plain compose.yaml files. By default no login is configured: the first time you open the app, a setup page asks you to create a username and password — there is no default password, so create your account right away and keep the app on your trusted network."
+
+[id-id]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge is a Docker Compose stack manager for your TerraMaster NAS. Create, edit, start, stop and update your Compose stacks from a fancy web UI, with real-time progress and terminal output. Packaged from the official Dockge Docker image (MIT license). Dockge talks to the Docker engine through the Docker socket (mounted read-only) to manage your stacks, and stores your stack definitions as plain compose.yaml files. By default no login is configured: the first time you open the app, a setup page asks you to create a username and password — there is no default password, so create your account right away and keep the app on your trusted network."
+
+[ar-sa]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge is a Docker Compose stack manager for your TerraMaster NAS. Create, edit, start, stop and update your Compose stacks from a fancy web UI, with real-time progress and terminal output. Packaged from the official Dockge Docker image (MIT license). Dockge talks to the Docker engine through the Docker socket (mounted read-only) to manage your stacks, and stores your stack definitions as plain compose.yaml files. By default no login is configured: the first time you open the app, a setup page asks you to create a username and password — there is no default password, so create your account right away and keep the app on your trusted network."
+
+[he-il]
+name = "Dockge"
+auth = "fe2131-art"
+descript = "Dockge is a Docker Compose stack manager for your TerraMaster NAS. Create, edit, start, stop and update your Compose stacks from a fancy web UI, with real-time progress and terminal output. Packaged from the official Dockge Docker image (MIT license). Dockge talks to the Docker engine through the Docker socket (mounted read-only) to manage your stacks, and stores your stack definitions as plain compose.yaml files. By default no login is configured: the first time you open the app, a setup page asks you to create a username and password — there is no default password, so create your account right away and keep the app on your trusted network."

@@ -1,0 +1,67 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: louislam/dockge:1.5.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # Dockge manages Docker Compose stacks: it talks to the Docker
+      # engine through the socket to list/create/start/stop stacks
+      # and stream their logs and terminal output. The socket is
+      # mounted read-only (same pattern as Dozzle #10): the API goes
+      # through the socket, the socket file itself is never written
+      # to. Without the socket Dockge cannot manage anything.
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      # /app/data is Dockge's data dir (accounts, settings,
+      # database). Mounted so the first-run account and settings
+      # survive restarts and container recreations.
+      - /Volume1/DockerAppData/__APP_ID__/data:/app/data
+      # /opt/stacks is the default stacks directory on Linux
+      # (backend/dockge-server.ts at 1.5.0; DOCKGE_STACKS_DIR
+      # below makes it explicit). Stack definitions live here as
+      # plain compose.yaml files, so they persist across restarts
+      # and container recreations. The official compose.yaml mounts
+      # the same two paths.
+      - /Volume1/DockerAppData/__APP_ID__/stacks:/opt/stacks
+    # Web UI only (the server listens on DOCKGE_PORT, default
+    # 5001). No other port is published (the single-port policy,
+    # same as Jenkins' agent port in #18 and OneDev's SSH port
+    # in #19).
+    ports:
+      - "18103:5001"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Tell Dockge where the stacks directory is (the image
+      # default on Linux is /opt/stacks; made explicit here, as
+      # in the official compose.yaml).
+      - DOCKGE_STACKS_DIR=/opt/stacks
+      # DOCKGE_PORT stays at the image default 5001 (the
+      # container port in the mapping above). The server reads
+      # args.port || DOCKGE_PORT || 5001 (backend/dockge-server.ts
+      # at 1.5.0).
+      # No default account is set: the first boot with an empty
+      # data folder shows a setup page in the web UI that creates
+      # the first account (see the .lang). No baked-in secret.
+    # No user: line. The image runs as root by design (no User in
+    # the image config) and Dockge must read the root-owned Docker
+    # socket; running unprivileged would break its core function
+    # (same reasoning as Dozzle #10).
+    healthcheck:
+      # The image ships its own HEALTHCHECK (extra/healthcheck, an
+      # HTTP GET of the Web UI root on DOCKGE_PORT, default 5001),
+      # repeated here with the pipeline's usual timings so the
+      # probe is visible in the package. The probe answers 200 as
+      # soon as the server is up, before any login, so a fresh
+      # install reports healthy right away (verified live, see
+      # research/terramaster-apps-24.md).
+      test: ["CMD-SHELL", "extra/healthcheck"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18103
+    protocol: http
